@@ -1,0 +1,50 @@
+{
+  "name": "tsender-erc20-airdop",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start",
+    "lint": "eslint",
+    "test:unit": "vitest",
+    "test:e2e:wallet-cache": "npx synpress",
+    "test:e2e": "npx playwright test",
+    "test:e2e:ui": "npm run test:e2e -- --ui"
+  },
+  "dependencies": {
+    "@rainbow-me/rainbowkit": "^2.2.8",
+    "@tanstack/react-query": "^5.90.2",
+    "next": "15.5.4",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-hot-toast": "^2.6.0",
+    "react-icons": "^5.5.0",
+    "viem": "^2.37.9",
+    "wagmi": "^2.17.5"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@playwright/test": "^1.55.1",
+    "@synthetixio/synpress": "^4.1.1",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.4",
+    "jsdom": "^27.0.0",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "vite-tsconfig-paths": "^5.1.4",
+    "vitest": "^3.2.4"
+  },
+  "resolutions": {
+    "playwright-core": "1.48.2",
+    "playwright": "1.48.2"
+  },
+  "overrides": {
+    "playwright-core": "1.48.2",
+    "playwright": "1.48.2"
+  }
+}
