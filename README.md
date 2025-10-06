@@ -18,6 +18,7 @@
 5. Deploy the application
    - [Fleek](https://hosting.fleek.xyz/dashboard/)
    - IPFS
+     - The site is currently deployed, using Pinata, at [this address](https://ipfs.io/ipfs/Qmep9abjYp8ZHQVRSUo1R3YYzMSY45seToXN7UVdhP24Rx/)
 
 ## [RainbowKit Configuration](https://rainbowkit.com/docs/installation#configure)
 
